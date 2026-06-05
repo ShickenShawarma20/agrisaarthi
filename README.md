@@ -355,7 +355,7 @@ Contributions, issues, and feature requests are welcome.
 
 ## 👨‍💻 About
 
-Designed and developed by **Vineet Mittal** and **Team NullPointers**.
+Designed and developed by **Kush Bansal** and **Team NullPointers**.
 
 
 * Built for ZYNK — an internal college hackathon.

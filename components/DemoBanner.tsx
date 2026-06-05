@@ -16,7 +16,7 @@ function DemoBannerContent() {
       // Pre-fill fake but realistic farmer data
       setFarmer({
         id: "demo-farmer-001",
-        name: "Vineet Mittal",
+        name: "Kush Bansal",
         phone: "+91 7049915277",
         village: "Demo Village",
         district: "Gwalior",

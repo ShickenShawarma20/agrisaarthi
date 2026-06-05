@@ -10,8 +10,8 @@ import { farmerCreateSchema } from "@/lib/server/validators";
 
 export async function GET(req: Request) {
   return NextResponse.json({
-    id: "farmer-vineet",
-    name: "Vineet Mittal",
+    id: "farmer-kush",
+    name: "Kush Bansal",
     phone: "+91 7049915277",
     village: "Gwalior",
     district: "Gwalior",

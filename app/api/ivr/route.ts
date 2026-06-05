@@ -7,7 +7,7 @@ import { fetchMandi } from '../../../lib/fetchMandi';
 // Dummy database for farmer profile
 const DUMMY_FARMER = {
   id: 'farmer_123',
-  name: 'Vineet Mittal',
+  name: 'Kush Bansal',
   district: 'Gwalior',
   state: 'Madhya Pradesh',
   primary_crop: 'Wheat',
